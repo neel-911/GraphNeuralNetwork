@@ -177,6 +177,3 @@ See `requirements.txt` for exact minimum versions.
 
 ---
 
-## License
-
-MIT — use freely for coursework, research, or personal projects.
